@@ -1,0 +1,17 @@
+[
+    {
+        "id": "c8e3b527-fb68-4dc1-8b35-6d69ec17d3a5",
+        "title": "This is a test task",
+        "description": "This is to create the basics of the project",
+        "acceptanceCriteria": [
+            {
+                "criteria": "Read user tasks from a source that stores JSON files",
+                "isCompleted": false
+            }
+        ],
+        "priority": 0,
+        "status": "in-progress",
+        "createDate": "2026-01-01T00:00:00.000Z",
+        "dueDate": "2026-01-07T00:00:00.000Z"
+    }
+]

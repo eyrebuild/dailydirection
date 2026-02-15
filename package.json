@@ -1,0 +1,27 @@
+{
+  "name": "dailydirection",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "tsc --build --clean",
+    "test": "jest --detectOpenHandles --silent",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx --fix",
+    "start:index": "node dist/index.js",
+    "start": "npm run build && npm run start:index"
+  },
+  "dependencies": {
+    "prettier": "2.8.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "@jest/test-sequencer": "^29.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^10.0.0"
+  }
+}
